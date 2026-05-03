@@ -130,3 +130,27 @@ input[type="checkbox"] {
   font-weight: 700;
   padding: 3.2rem 0;
 }
+
+
+
+
+
+
+
+/* challange css */
+.card{
+  border-style: solid;
+  width: 50%;
+  margin: 30px auto;
+  padding: 30px;
+ 
+}
+.card>p{
+  text-align: center;
+}
+.div{
+  display: flex;
+    flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
